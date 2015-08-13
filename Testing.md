@@ -33,7 +33,6 @@ if you want anything globally do these:
 * `npm install -g karma-phantomjs-launcher`
 * `npm install -g cordova`
 
-
 * `cd test`
 * `karma init my.conf.js` - just keep pressing enter
 * `gulp test` - to run the test
