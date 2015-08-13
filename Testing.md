@@ -1,8 +1,12 @@
+## Run after cloning
+1. npm install
+2. npm install -g gulp
+
 # Protractor
 ## Links
 [ionic - protractor](http://learn.ionicframework.com/formulas/Protractor/)
 
-## Setup
+## Initial Setup
 
 * `npm install -g protractor` or just `npm install`
 * `webdriver-manager update`
@@ -13,7 +17,6 @@
 
 ## Config
 protractor.config.js
-
 
 ## Running Tests
 1. `ionic serve` and `webdriver-manager start` must be running in the background
@@ -33,13 +36,11 @@ if you want anything globally do these:
 * `npm install -g karma-phantomjs-launcher`
 * `npm install -g cordova`
 
+## config
 * `cd test`
 * `karma init my.conf.js` - just keep pressing enter
-* `gulp test` - to run the test
-
-## config
-
 * gulpfile.js
 * karma init my.conf.js
 
-
+## Running tests
+* `gulp test` - to run the test
