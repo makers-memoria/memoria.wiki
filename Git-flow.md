@@ -10,6 +10,7 @@ ticket should move from `to do` into `doing`
 * git pull origin dev, solve merge conflicts
 * push branch `git push origin <branch>`
 * on github, there should be a thing prompting you to make a pull request, do that, click files changed tab to check for mistakes
+* On opening the pull request, type `Closes #issueNumber` into the comments box so that git and waffle know to move the issue from `doing` into `QA`
 * let people know that you've made a pull request so they can QA. after they've QAed, they'll merge and delete the branch
 * notify everyone to pull
 
