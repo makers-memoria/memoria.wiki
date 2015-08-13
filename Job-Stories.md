@@ -5,14 +5,14 @@
 ```
 
 ```
-* When know how the app works,
+* When I know how the app works,
 * I want a place that I can enter a question and its answer,
 * So that the app can help to test me periodically
 ```
 ```
 * When I am having a life,
 * I want to be notified when it's time to answer a question,
-* So that I don't have to keep on checking my phone
+* So that I don't have to keep checking my phone
 ```
 ```
 * When I get a question right,
