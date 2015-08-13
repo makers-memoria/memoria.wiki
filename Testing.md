@@ -18,3 +18,29 @@ protractor.config.js
 ## Running Tests
 1. `ionic serve` and `webdriver-manager start` must be running in the background
 2.  `protractor test/protractor.config.js` to run a test
+
+# Karma
+## Links
+[karma set-up](http://mcgivery.com/unit-testing-ionic-app/)
+
+## Setup
+* `npm install`
+if you want anything globally do these:
+* `npm install -g karma-cli`
+* `npm install karma`
+* `npm install -g gulp`
+* `npm install -g phantomjs`
+* `npm install -g karma-phantomjs-launcher`
+* `npm install -g cordova`
+
+
+* `cd test`
+* `karma init my.conf.js` - just keep pressing enter
+* `gulp test` - to run the test
+
+## config
+
+* gulpfile.js
+* karma init my.conf.js
+
+
