@@ -1,7 +1,7 @@
 # How to Git It Done
 
-* make issue `go to issues on repo. click new issue. describe and predict commit messages`
-* checkout to dev branch `git checkout dev`
+1. make issue `go to issues on repo. click new issue. describe and predict commit messages`
+2. checkout to dev branch `git checkout dev`
 * branch out with issue #number `git checkout -b 1-remove-superfluous`
 * blank push the branch `git push origin <branch>`
 ticket should move from backlog
