@@ -4,7 +4,7 @@
 2. checkout to dev branch `git checkout dev`
 * branch out with issue #number `git checkout -b 1-remove-superfluous`
 * blank push the branch `git push origin <branch>`
-ticket should move from backlog
+ticket should move from `to do` into `doing`
 * go about your coding
 * git add and commmit
 * git pull origin dev, solve merge conflicts
