@@ -1,4 +1,4 @@
-When I am opening the app for the first time,
+```When I am opening the app for the first time,
 I want to have an explanation of how the app works,
 So I won't be confused (settings tab becomes about tab explaining things)
 
@@ -36,4 +36,4 @@ So that my learning is positively reinforced
 
 When I have been using the app for awhile,
 I want to have new feature to explore and progression for my pet
-So that I that I keep using the app and keep learning more
+So that I that I keep using the app and keep learning more```
