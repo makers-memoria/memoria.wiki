@@ -4,8 +4,8 @@
 
 # Protractor
 ## Links
-[ionic - protractor](http://learn.ionicframework.com/formulas/Protractor/)
-[cheatsheet](https://spagettikoodi.wordpress.com/2015/01/14/angular-testing-cheat-sheet/)
+* [ionic - protractor](http://learn.ionicframework.com/formulas/Protractor/)
+* [cheatsheet](https://spagettikoodi.wordpress.com/2015/01/14/angular-testing-cheat-sheet/)
 
 ## Initial Setup
 
