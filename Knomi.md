@@ -29,3 +29,4 @@ from { background-position:    0px; }
  to { background-position: -<width>px; }
 }
 ```
+* To generate more spritesheets, check this out [SWF to PNG Spritesheet Generator](https://fermmm.wordpress.com/2011/02/04/swf-spritesheet-creator/)
