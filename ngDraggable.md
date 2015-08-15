@@ -1,4 +1,19 @@
+## Github
 [ngDraggable Github](https://github.com/fatlinesofcode/ngDraggable)
+
+## Testing Drag and Drop
+[Stack Overflow Solution](http://stackoverflow.com/questions/30482662/protractor-e2e-test-for-angular-html5-drag-and-drop)
+```
+browser
+        .actions()
+        .dragAndDrop(element(by.className("foodItem")), element(by.className("starterKnomi")))
+        .perform()
+        .then(function() {
+      browser.sleep(3000);
+      expect(hasClass(element(by.className('foodItem')), 'ng-hide')).toBe(true);
+      expect(hasClass(element(by.className('speech')), 'ng-hide')).toBe(false);
+```
+* Selenium webdriver can be programmed to click, drag and drop from element to element. It can even drag and drop to a specific x y coordinate
 
 # Setting Up
 
