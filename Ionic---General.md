@@ -12,15 +12,15 @@
 )}
 ```
 
-* Then
+   Then
 ```javascript
-console.log($stateParams.<name of param>)
+$stateParams.paramName
 ```
 
 * Name of param as found in `app.js` (without the `:`):
 ```javascript
 .state('tab.question-answer', {
-    url: '/questions/:studyItemId',
+    url: '/questions/:paramName',
     views: {
       'tab-questions': {
         templateUrl: 'templates/question-answer.html',
