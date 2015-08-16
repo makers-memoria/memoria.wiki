@@ -1,0 +1,75 @@
+# Setting up firebase
+
+Add the following two scripts to index:
+```html
+<script src="https://cdn.firebase.com/js/client/2.2.4/firebase.js"></script>`
+<script src="https://cdn.firebase.com/libs/angularfire/1.1.2/angularfire.min.js"></script>
+```
+
+Require `'firebase'` in the `app.js`:
+```javascript
+angular.module('starter', ['ionic', 'starter.controllers', 'starter.services', 'firebase'])
+```
+
+Require `'firebase'` in the controllers.js:
+```javascript
+angular.module('starter.controllers', ['firebase'])
+```
+
+# Adding to firebase 
+## FirebaseArray
+
+#####Create a factory that returns the array: 
+```javascript
+.factory('QuestionFactory', ['$firebaseArray', function($firebaseArray) {
+  var itemRef =  new Firebase('https://<name>.firebaseio.com/<name_of_array>');
+  return $firebaseArray(itemRef);
+}])
+```
+
+#####Require it in the controller and add new data with `$add`:
+```javascript
+.controller('QsCtrl', function($scope, QuestionFactory) {
+
+  $scope.items = QuestionFactory;
+
+  $scope.addQuestion = function(){
+    $scope.items.$add({
+    question: $scope.items.question,
+    answer: $scope.items.answer,
+    date: Date.now(),
+    interval: 5 * 1000
+    });
+  };
+```
+
+#####In the html:
+
+   To grab data:
+ ```html
+ <div class="list list-inset">
+   <label class="item item-input">   
+     <input type="text" placeholder="Question" ng-model="items.question">
+   </label>
+ </div>
+ ```
+
+   To submit:
+ ```html
+ <a href="#/questions-tab" ng-click="addQuestion()" class="button button-block button-assertive">Submit</a>
+ ```
+
+#####Other stuff:
+ 
+   To get the id of an array object just use 
+   ```javascript
+   item.$id
+   ```
+ 
+   To get an array object through an object id:
+   ```javascript
+   var list = QuestionFactory;
+   list.$getRecord(item.$id);
+   ```
+
+
