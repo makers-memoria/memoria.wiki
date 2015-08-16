@@ -17,7 +17,7 @@
 $stateParams.paramName
 ```
 
-* Name of param as found in `app.js` (without the `:`):
+   Name of param as found in `app.js` (without the `:`):
 ```javascript
 .state('tab.question-answer', {
     url: '/questions/:paramName',
