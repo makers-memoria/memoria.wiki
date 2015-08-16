@@ -73,7 +73,7 @@ list.$getRecord(item.$id);
 ```
 
 # Links
-## Firebase Website
+### Firebase Website
 * [AngularFire Library](https://www.firebase.com/docs/web/libraries/angular/api.html#angularfire)
 * [Firebase-Ionic Start Guide](https://www.firebase.com/docs/web/libraries/ionic/guide.html)
 * [Firebase Examples and Code Snippets](https://www.firebase.com/docs/web/recipes.html)
@@ -82,7 +82,7 @@ list.$getRecord(item.$id);
 * [Examples of FirebaseArrays](https://github.com/katowulf/Firebase.getAsArray)
 * [Firebase http requests API usage](https://www.firebase.com/docs/rest/api/)
 
-## Testing
+### Testing
 * [Testing Examples - Firebase Team](https://github.com/firebase/angularfire/tree/master/tests)
 * [E2E Testing - firebase-server (substitute firebase) ](https://www.firebase.com/blog/2015-04-24-end-to-end-testing-firebase-server.html)
 * [Mockfirebase](https://github.com/katowulf/mockfirebase)
