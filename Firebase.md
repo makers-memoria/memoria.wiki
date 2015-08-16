@@ -55,21 +55,21 @@ angular.module('starter.controllers', ['firebase'])
  ```
 
    To submit:
- ```html
+```html
  <a href="#/questions-tab" ng-click="addQuestion()" class="button button-block button-assertive">Submit</a>
- ```
+```
 
 #####Other stuff:
  
    To get the id of an array object just use 
-   ```javascript
-   item.$id
-   ```
+```javascript
+item.$id
+```
  
    To get an array object through an object id:
-   ```javascript
-   var list = QuestionFactory;
-   list.$getRecord(item.$id);
-   ```
+```javascript
+var list = QuestionFactory;
+list.$getRecord(item.$id);
+```
 
 
