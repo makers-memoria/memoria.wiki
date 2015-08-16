@@ -2,7 +2,7 @@
 
 Add the following two scripts to index:
 ```html
-<script src="https://cdn.firebase.com/js/client/2.2.4/firebase.js"></script>`
+<script src="https://cdn.firebase.com/js/client/2.2.4/firebase.js"></script>
 <script src="https://cdn.firebase.com/libs/angularfire/1.1.2/angularfire.min.js"></script>
 ```
 
