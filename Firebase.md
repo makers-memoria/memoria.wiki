@@ -61,7 +61,7 @@ angular.module('starter.controllers', ['firebase'])
 
 #####Other stuff:
  
-   To get the id of an array object just use 
+   To get the id of an array object use: 
 ```javascript
 item.$id
 ```
