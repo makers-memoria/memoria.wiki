@@ -6,6 +6,9 @@
 ## Links
 * [ionic - protractor](http://learn.ionicframework.com/formulas/Protractor/)
 * [cheatsheet](https://spagettikoodi.wordpress.com/2015/01/14/angular-testing-cheat-sheet/)
+* [ngCordovaMocks for Testing](http://justinrodenbostel.com/2015/02/04/getting-started-with-ionic-ngcordova/)
+* [Protractor Locators](http://angular.github.io/protractor/#/locators)
+* [Protractor Docs](http://angular.github.io/protractor/#/api?view=ProtractorBy)
 
 ## Initial Setup
 
