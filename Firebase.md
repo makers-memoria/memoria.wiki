@@ -56,7 +56,7 @@ angular.module('starter.controllers', ['firebase'])
 
    To submit:
 ```html
- <a href="#/questions-tab" ng-click="addQuestion()" class="button button-block button-assertive">Submit</a>
+ <button ng-click="addQuestion()" class="button button-block button-assertive">Submit</button>
 ```
 
 #####Other stuff:
