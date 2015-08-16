@@ -16,7 +16,7 @@ Require `'firebase'` in the controllers.js:
 angular.module('starter.controllers', ['firebase'])
 ```
 
-# Adding to firebase 
+# Adding to the database 
 ## FirebaseArray
 
 #####Create a factory that returns the array: 
