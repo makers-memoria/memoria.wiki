@@ -5,14 +5,16 @@
 `.controller('KnomiCtrl', function($scope, ..., $ionicModal) {...})`
 * The modal config is placed in the controller
 
-```$ionicModal.fromTemplateUrl('my-modal.html', {
+```
+$ionicModal.fromTemplateUrl('my-modal.html', {
     scope: $scope,
     animation: 'slide-in-up'
   }).then(function(modal) {
     $scope.modal = modal;
-  });
+});
 ```
 * The code for the modal itself goes into the view
+
 ```
 <script id="my-modal.html" type="text/ng-template">
       <ion-modal-view>
@@ -32,7 +34,8 @@
 </script>
 ```
 * These are the functions for the modals that go into the controller probably under the config
-```$scope.openModal = function() {
+```
+  $scope.openModal = function() {
     console.log('modal')
     $scope.modal.show();
   };
