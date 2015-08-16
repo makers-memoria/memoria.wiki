@@ -87,3 +87,4 @@ list.$getRecord(item.$id);
 * [E2E Testing - firebase-server (substitute firebase) ](https://www.firebase.com/blog/2015-04-24-end-to-end-testing-firebase-server.html)
 * [Mockfirebase](https://github.com/katowulf/mockfirebase)
 * [Protractor-http-mock](https://github.com/atecarlos/protractor-http-mock)
+* [httpbackend](https://github.com/nchaulet/httpbackend)
