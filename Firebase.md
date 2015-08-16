@@ -80,7 +80,7 @@ list.$getRecord(item.$id);
 * [Best Practices for FirebaseArrays (Part 1)](https://www.firebase.com/blog/2014-04-28-best-practices-arrays-in-firebase.html)
 * [Best Practices for FirebaseArrays (Part 2)](https://www.firebase.com/blog/2014-05-06-synchronized-arrays.html)
 * [Examples of FirebaseArrays](https://github.com/katowulf/Firebase.getAsArray)
-* [Firebase http requests API usage](https://www.firebase.com/docs/rest/api/)
+* [Firebase http requests & API usage](https://www.firebase.com/docs/rest/api/)
 
 ### Testing
 * [Testing Examples - Firebase Team](https://github.com/firebase/angularfire/tree/master/tests)
