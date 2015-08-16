@@ -4,7 +4,7 @@
 
 # Routing
 
-* To get params from url:
+   To get params from url:
     Require `$stateParams` in controller:
 ```javascript
 .controller('questionAnswerCtrl', function($scope, $stateParams, QuestionFactory) {
