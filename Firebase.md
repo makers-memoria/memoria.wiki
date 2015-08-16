@@ -73,6 +73,6 @@ list.$getRecord(item.$id);
 ```
 
 # Links
-[AngularFire Library](https://www.firebase.com/docs/web/libraries/angular/api.html#angularfire)
-[Firebase-Ionic Start Guide](https://www.firebase.com/docs/web/libraries/ionic/guide.html)
-[Firebase Examples and Code Snippets](https://www.firebase.com/docs/web/recipes.html)
+* [AngularFire Library](https://www.firebase.com/docs/web/libraries/angular/api.html#angularfire)
+* [Firebase-Ionic Start Guide](https://www.firebase.com/docs/web/libraries/ionic/guide.html)
+* [Firebase Examples and Code Snippets](https://www.firebase.com/docs/web/recipes.html)
