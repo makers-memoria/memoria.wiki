@@ -6,12 +6,12 @@ Add the following two scripts to index:
 <script src="https://cdn.firebase.com/libs/angularfire/1.1.2/angularfire.min.js"></script>
 ```
 
-Require `'firebase'` in the `app.js`:
+Require `'firebase'` in `app.js`:
 ```javascript
 angular.module('starter', ['ionic', 'starter.controllers', 'starter.services', 'firebase'])
 ```
 
-Require `'firebase'` in the controllers.js:
+Require `'firebase'` in `controllers.js`:
 ```javascript
 angular.module('starter.controllers', ['firebase'])
 ```
