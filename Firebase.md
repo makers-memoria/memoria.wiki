@@ -59,6 +59,35 @@ angular.module('starter.controllers', ['firebase'])
  <button ng-click="addQuestion()" class="button button-block button-assertive">Submit</button>
 ```
 
+## FirebaseObject
+
+#####Create a factory that returns the object: 
+
+```javascript
+.factory('<name_of_factory>', ['$firebaseObject', function($firebaseObject) {
+  var itemRef =  new Firebase('https://<database_name>.firebaseio.com/<table_key>/<obejct_key>');
+  return $firebaseObject(itemRef);
+}])
+```
+
+#####Require it in the controller and pull out the value after loading
+
+```javascript
+.controller('<name_of_controller>', function(<name_of_factory>) {
+    <name_of_factory>.$loaded().then(function() {
+    $scope.<name_of_varaible_in_view> = <name_of_factory>.$value
+  })
+})
+```
+Put `{{<name_of_varaible_in_view>}}` in the html view where you want it to appear
+
+## Updating data
+
+```javascript
+  var itemRef =  new Firebase('https://studymemoria.firebaseio.com/<table_key>');
+  itemRef.update({<new_data_object>})
+```
+
 #####Other stuff:
  
    To get the id of an array object use: 
