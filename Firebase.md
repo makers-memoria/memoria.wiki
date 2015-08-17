@@ -88,6 +88,20 @@ Put `{{<name_of_variable_in_view>}}` in the html view where you want it to appea
   itemRef.update({<new_data_object>})
 ```
 
+## Snapshot
+
+To update a view you need to get a snapshot of the database
+
+```javascript
+var itemRef =  new Firebase('https://<database_name>.firebaseio.com/<table_name>');
+
+// In your function call
+itemRef.on("value", function(snapshot) {
+      allData = (snapshot.val());
+      $scope.<variable_name> = allData.<key_name>;
+    });
+```
+
 #####Other stuff:
  
    To get the id of an array object use: 
