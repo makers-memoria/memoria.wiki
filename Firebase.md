@@ -79,7 +79,7 @@ angular.module('starter.controllers', ['firebase'])
   })
 })
 ```
-Put `{{<name_of_varaible_in_view>}}` in the html view where you want it to appear
+Put `{{<name_of_variable_in_view>}}` in the html view where you want it to appear
 
 ## Updating data
 
