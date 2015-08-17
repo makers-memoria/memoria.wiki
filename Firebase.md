@@ -84,7 +84,7 @@ Put `{{<name_of_variable_in_view>}}` in the html view where you want it to appea
 ## Updating data
 
 ```javascript
-  var itemRef =  new Firebase('https://studymemoria.firebaseio.com/<table_key>');
+  var itemRef =  new Firebase('https://<database_name>.firebaseio.com/<table_key>');
   itemRef.update({<new_data_object>})
 ```
 
